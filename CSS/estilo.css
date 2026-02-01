@@ -1,0 +1,442 @@
+/* Importa a fonte Inter do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+/* Variáveis CSS para cores e fontes */
+:root {
+    --primary-color: #e53935; /* Vermelho vibrante para detalhes */
+    --background-color-dark: #121212; /* Fundo principal escuro */
+    --surface-color-dark: #1e1e1e; /* Superfícies e cards mais claros no tema escuro */
+    --text-color-dark: #ffffff; /* Texto principal branco */
+    --text-secondary-color-dark: #b0b0b0; /* Texto secundário cinza */
+
+    --background-color-light: #f5f5f5; /* Fundo principal claro */
+    --surface-color-light: #ffffff; /* Superfícies e cards brancos */
+    --text-color-light: #1e1e1e; /* Texto principal preto */
+    --text-secondary-color-light: #666666; /* Texto secundário cinza escuro */
+
+    --font-family-primary: 'Inter', sans-serif;
+}
+
+/* Estilos de tema padrão (claro) */
+body {
+    font-family: var(--font-family-primary);
+    background-color: var(--background-color-light);
+    color: var(--text-color-light);
+    margin: 0;
+    padding: 0;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Estilos de tema escuro, ativados pela classe .dark-theme */
+body.dark-theme {
+    background-color: var(--background-color-dark);
+    color: var(--text-color-dark);
+}
+
+body.dark-theme .header,
+body.dark-theme .main-nav,
+body.dark-theme .footer,
+body.dark-theme .main-content,
+body.dark-theme .post-card,
+body.dark-theme .info-card,
+body.dark-theme .matriculas-section,
+body.dark-theme .sobre-container,
+body.dark-theme .matricula-form {
+    background-color: var(--surface-color-dark);
+    color: var(--text-color-dark);
+}
+
+body.dark-theme .welcome-message-header,
+body.dark-theme .post-card p,
+body.dark-theme .footer,
+body.dark-theme .footer-links a,
+body.dark-theme .login-button {
+    color: var(--text-secondary-color-dark);
+}
+
+body.dark-theme .main-nav a {
+    color: var(--text-color-dark);
+}
+
+/* Alteração: no tema escuro, o link do menu de navegação fica vermelho no hover */
+body.dark-theme .main-nav a:hover {
+    background-color: transparent;
+    color: var(--primary-color);
+}
+
+body.dark-theme .social-media a,
+body.dark-theme .theme-toggle-button {
+    color: var(--text-color-dark);
+}
+
+/* Alteração: no tema escuro, os ícones das redes sociais mudam de cor no hover */
+body.dark-theme .social-media a:hover {
+    color: var(--primary-color);
+}
+
+/* Alteração: no tema escuro, os links do rodapé mudam de cor no hover */
+body.dark-theme .footer-links a:nth-child(1):hover, /* Sobre Nós */
+body.dark-theme .footer-links a:nth-child(2):hover { /* Contato */
+    color: var(--primary-color);
+}
+
+/* Alteração: no tema escuro, o botão de tema muda de cor no hover */
+body.dark-theme .theme-toggle-button:hover {
+    color: var(--primary-color);
+}
+
+/* Estilos gerais de layout */
+.main-content {
+    background-color: var(--surface-color-light);
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.section-title {
+    color: var(--primary-color);
+    font-weight: 700;
+    font-size: 2em;
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* -------------------- CABEÇALHO -------------------- */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: var(--surface-color-light);
+    color: var(--text-color-light);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.header-left, .header-right {
+    display: flex;
+    align-items: center;
+}
+
+.state-municipality-photos img {
+    height: 40px;
+    margin-right: 5px;
+}
+
+.logo-container {
+    text-align: center;
+}
+
+.logo {
+    height: 60px;
+}
+
+.welcome-message-header {
+    font-size: 0.9em;
+    margin-top: 5px;
+    color: var(--text-secondary-color-light);
+}
+
+.login-button {
+    background-color: transparent;
+    color: var(--text-color-light);
+    border: 1px solid var(--text-color-light);
+    padding: 8px 16px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.login-button:hover {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    color: #fff;
+}
+
+.social-media a {
+    color: var(--text-color-light);
+    font-size: 1.2em;
+    margin-left: 15px;
+    transition: color 0.3s;
+}
+
+/* Alteração: o ícone da rede social fica vermelho no hover */
+.social-media a:hover {
+    color: var(--primary-color);
+}
+
+.theme-toggle-button {
+    background: none;
+    border: none;
+    color: var(--text-color-light);
+    font-size: 1.5em;
+    margin-left: 15px;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.theme-toggle-button:hover {
+    color: var(--primary-color);
+}
+
+/* -------------------- NAVEGAÇÃO -------------------- */
+.main-nav {
+    background-color: #f0f0f0; /* Cor mais clara para contraste */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s ease;
+}
+
+.nav-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.nav-list li a {
+    display: block;
+    padding: 15px 25px;
+    color: var(--text-color-light);
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Alteração: apenas o texto fica vermelho no hover, removendo o fundo */
+.nav-list li a:hover {
+    background-color: transparent;
+    color: var(--primary-color);
+}
+
+
+/* -------------------- PÁGINA INICIAL (INDEX) -------------------- */
+.welcome-section {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.welcome-message {
+    font-size: 2.5em;
+    color: var(--primary-color);
+    margin: 0;
+}
+
+.banner-section {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.banner {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.posts-section {
+    margin-top: 40px;
+}
+
+.post-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.post-card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+.post-card:hover {
+    transform: translateY(-5px);
+}
+
+.post-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.post-card h3 {
+    color: var(--primary-color);
+    padding: 10px 15px 0;
+    margin: 0;
+}
+
+.post-card p {
+    padding: 0 15px 15px;
+    margin: 0;
+    color: var(--text-secondary-color-light);
+}
+
+/* -------------------- RODAPÉ -------------------- */
+.footer {
+    background-color: var(--surface-color-light);
+    padding: 20px;
+    text-align: center;
+    color: var(--text-secondary-color-light);
+    margin-top: 40px;
+    box-shadow: 0 -2px 4px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-links a {
+    color: var(--text-secondary-color-light);
+    text-decoration: none;
+    margin: 0 10px;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: var(--primary-color);
+}
+
+/* -------------------- PÁGINA DE MATRÍCULAS -------------------- */
+/* Estilo para centralizar texto e elementos */
+.text-center {
+    text-align: center;
+}
+
+/* Estilo para o botão de Matrícula */
+.matricula-button {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: #ffffff;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.1em;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.matricula-button:hover {
+    background-color: #d32f2f; /* Um tom de vermelho um pouco mais escuro */
+    transform: translateY(-2px);
+}
+
+/* Estilo para os cards de informações */
+.info-card {
+    background-color: var(--surface-color-light);
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px auto; /* Centraliza o card */
+    max-width: 600px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s ease;
+}
+
+/* Estilo do card para tema escuro */
+body.dark-theme .info-card {
+    background-color: var(--surface-color-dark);
+    border: 1px solid #444;
+}
+
+/* Centralizando o conteúdo dentro do info-card */
+.info-card ul {
+    text-align: left;
+    display: inline-block;
+    padding-left: 0;
+    list-style-position: inside;
+}
+
+/* -------------------- PÁGINA SOBRE -------------------- */
+/* Alteração: Layout de três colunas para a seção 'sobre' */
+.sobre-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.sobre-content {
+    flex-grow: 1;
+    max-width: 600px;
+    text-align: justify;
+}
+
+/* Oculta as imagens em telas menores */
+@media (max-width: 768px) {
+    .sobre-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .sobre-sidebar-left,
+    .sobre-sidebar-right {
+        display: none;
+    }
+}
+
+/* -------------------- RESPONSIVIDADE GERAL -------------------- */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .header-left, .header-right {
+        margin-top: 10px;
+        flex-direction: column;
+    }
+
+    .nav-list {
+        flex-direction: column;
+    }
+
+    .nav-list li a {
+        padding: 10px;
+    }
+
+    .main-content {
+        margin: 10px;
+        padding: 10px;
+    }
+
+    .social-media {
+        margin-top: 10px;
+    }
+
+    .login-area {
+        margin-top: 10px;
+    }
+}
+/* --- Estilo para links de notícias --- */
+.post-card h3 a,
+.noticias-container h3 a {
+    color: inherit; /* Faz o link herdar a cor do elemento pai (o h3) */
+    text-decoration: none; /* Remove o sublinhado do link */
+}
+
+.post-card h3 a:hover,
+.noticias-container h3 a:hover {
+    color: var(--primary-color); /* Altera a cor do link ao passar o mouse */
+    text-decoration: underline; /* Adiciona o sublinhado apenas ao passar o mouse */
+}
+
+/* Estilo para a imagem dentro dos posts de notícias */
+.full-post img {
+    max-width: 20%; /* Nova largura máxima para a imagem */
+    height: auto;
+    display: block; /* Transforma a imagem em um elemento de bloco */
+    margin: 0 auto 20px; /* Centraliza a imagem e adiciona uma margem inferior */
+    border-radius: 8px;
+}

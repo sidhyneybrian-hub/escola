@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contatos - Escola Estadual Murilo Braga</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* Estilos específicos para a página de contatos */
+        .contact-container {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .contact-info, .contact-form, .contact-map {
+            background-color: var(--surface-color-light);
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .dark-theme .contact-info, .dark-theme .contact-form, .dark-theme .contact-map {
+            background-color: var(--surface-color-dark);
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.4);
+        }
+
+        .contact-info ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .contact-info li {
+            margin-bottom: 10px;
+        }
+
+        .contact-info i {
+            color: var(--primary-color);
+            margin-right: 10px;
+        }
+
+        .contact-form form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .contact-form label {
+            font-weight: 600;
+        }
+
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+            background-color: var(--background-color-light);
+            color: var(--text-color-light);
+            transition: background-color 0.3s, border-color 0.3s;
+        }
+
+        .dark-theme .contact-form input, .dark-theme .contact-form textarea {
+            background-color: #333;
+            border-color: #555;
+            color: var(--text-color-dark);
+        }
+
+        .contact-form button {
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+            transition: background-color 0.3s;
+        }
+
+        .contact-form button:hover {
+            background-color: #d32f2f;
+        }
+
+        .contact-map {
+            text-align: center;
+        }
+
+        .contact-map iframe {
+            width: 100%;
+            height: 400px;
+            border: 0;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-left">
+            <div class="state-municipality-photos">
+                <img src="imagens/estado.png" alt="Foto do Estado">
+                <img src="imagens/municipio.png" alt="Foto do Município">
+            </div>
+        </div>
+        <div class="header-center">
+            <div class="logo-container">
+                <a href="index.html">
+                    <img src="imagens/logo-escola.png" alt="Logo da Escola" class="logo">
+                </a>
+            </div>
+            <div class="welcome-message-header">
+                <h1 class="welcome-message">Bem-vindo(a) à nossa escola!</h1>
+            </div>
+        </div>
+        <div class="header-right">
+            <div class="login-area">
+                <a href="#" class="login-button">Fazer Login</a>
+            </div>
+            <div class="social-media">
+                <a href="https://www.instagram.com/familia.murilo.braga/" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://web.whatsapp.com" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                <a href="https://www.facebook.com/murilo.braga.73113" target="_blank"><i class="fab fa-facebook"></i></a>
+            </div>
+            <button class="theme-toggle-button" aria-label="Alternar Tema">
+                <i class="fas fa-sun"></i>
+            </button>
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <ul class="nav-list">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="cursos.html">Cursos</a></li>
+            <li><a href="matriculas.html">Matrículas</a></li>
+            <li><a href="atendimento.html">Atendimento</a></li>
+            <li><a href="noticias.html">Notícias</a></li>
+            <li><a href="eventos.html">Eventos</a></li>
+            <li><a href="galeria.html">Galeria</a></li>
+            <li><a href="contatos.html">Contatos</a></li>
+        </ul>
+    </nav>
+
+    <main class="main-content">
+        <section class="contact-container">
+            <h2 class="section-title">Entre em Contato</h2>
+            
+            <div class="contact-info">
+                <h3>Informações da Escola</h3>
+                <ul>
+                    <li><i class="fas fa-map-marker-alt"></i> Av. Sete de Setembro, 1561 - Centro, Porto Velho - RO, 76848-000, Brasil</li>
+                    <li><i class="fas fa-phone"></i> (69) 99256-1022</li>
+                    <li><i class="fas fa-envelope"></i> contato@escola.br</li>
+                </ul>
+            </div>
+
+            <div class="contact-form">
+                <h3>Envie sua Mensagem</h3>
+                <form action="#" method="post">
+                    <label for="name">Nome:</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="subject">Assunto:</label>
+                    <input type="text" id="subject" name="subject" required>
+                    
+                    <label for="message">Mensagem:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+
+                    <button type="submit">Enviar Mensagem</button>
+                </form>
+            </div>
+
+            <div class="contact-map">
+    <h3>Nossa Localização</h3>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3943.0847424911765!2d-63.89679198516086!3d-8.761066892644246!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x923232c453072215%3A0x60098f98a3b5a193!2sEscola%20Estadual%20Murilo%20Braga!5e0!3m2!1spt-BR!2sbr!4v1628178123456!5m2!1spt-BR!2sbr" allowfullscreen="" loading="lazy"></iframe>
+</div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="sobre.html">Sobre Nós</a>
+                <a href="#">Contato</a>
+                <a href="#">Política de Privacidade</a>
+            </div>
+            <p>&copy; 2025 Escola Fictícia. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+    
+    <script src="js/script.js"></script>
+</body>
+</html>

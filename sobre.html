@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre - Escola Estadual Murilo Braga</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* Estilos para o container do vídeo */
+        .video-container {
+            display: flex;
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+        .video-container iframe {
+            width: 100%;
+            max-width: 800px;
+            height: auto;
+            aspect-ratio: 16 / 9;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        .dark-theme .video-container iframe {
+            box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-left">
+            <div class="state-municipality-photos">
+                <img src="imagens/estado.png" alt="Foto do Estado">
+                <img src="imagens/municipio.png" alt="Foto do Município">
+            </div>
+        </div>
+        <div class="header-center">
+            <div class="logo-container">
+                <a href="index.html">
+                    <img src="imagens/logo-escola.png" alt="Logo da Escola" class="logo">
+                </a>
+            </div>
+            <div class="welcome-message-header" style="color: #e53935; font-size: 1.5em; font-weight: bold; text-align: center; margin-top: 10px;">
+                Bem-vindo(a) à nossa escola!
+            </div>
+        </div>
+        <div class="header-right">
+            <div class="login-area">
+                <a href="#" class="login-button">Fazer Login</a>
+            </div>
+            <div class="social-media">
+                <a href="https://www.instagram.com/familia.murilo.braga/" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://web.whatsapp.com" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                <a href="https://www.facebook.com/murilo.braga.73113" target="_blank"><i class="fab fa-facebook"></i></a>
+            </div>
+            <button id="theme-toggle-button" class="theme-toggle-button">
+                <i class="fas fa-sun"></i>
+            </button>
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <ul class="nav-list">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="cursos.html">Cursos</a></li>
+            <li><a href="matriculas.html">Matrículas</a></li>
+            <li><a href="atendimento.html">Atendimento</a></li>
+            <li><a href="noticias.html">Notícias</a></li>
+            <li><a href="eventos.html">Eventos</a></li>
+            <li><a href="galeria.html">Galeria</a></li>
+            <li><a href="contatos.html">Contatos</a></li>
+        </ul>
+    </nav>
+    
+    <main class="main-content">
+        <div class="sobre-container">
+            <div class="sobre-sidebar-left">
+                <img src="imagens/imagem-lateral-1.jpg" alt="Imagem lateral 1">
+            </div>
+            <div class="sobre-content">
+                <h2 class="section-title">Sobre a Escola Estadual Murilo Braga</h2>
+                <p>A Escola Estadual de Ensino Médio Murilo Braga, localizada em Porto Velho, RO, é uma instituição pública de destaque com mais de 70 anos de história. A escola é conhecida por sua inovação, engajamento social e por formar cidadãos conscientes e criativos.</p>
+                
+                <h3>Prêmios e Reconhecimentos</h3>
+                <p>A Escola Murilo Braga é a primeira escola pública de Rondônia a receber o prêmio de **Escola Destaque em Educação para Sustentabilidade**, uma iniciativa do Instituto Claro. Este reconhecimento se deve ao projeto "Descarte Solidário", que transformou o descarte de lixo tecnológico em uma ferramenta de conscientização e inclusão social. O projeto rendeu à escola um laboratório de informática completo e moderno, beneficiando diretamente 1.250 estudantes.</p>
+
+                <h3>Desempenho no SAERO</h3>
+                <p>Também não foram encontrados dados disponíveis sobre o desempenho da escola no SAERO (Sistema de Avaliação da Educação de Rondônia). Essa avaliação é realizada anualmente com alunos da rede estadual, e os resultados oficiais são divulgados pela SEDUC-RO.</p>
+                
+                <h3>Conclusão</h3>
+                <p>A Escola Murilo Braga é um exemplo de como a educação pública pode transformar realidades por meio da inovação, do engajamento social e da valorização dos estudantes como protagonistas de seu próprio aprendizado. Com uma trajetória marcada por prêmios, projetos reconhecidos nacionalmente e forte inserção comunitária, a escola segue formando não apenas alunos preparados academicamente, mas cidadãos conscientes, criativos e atuantes.</p>
+            </div>
+            <div class="sobre-sidebar-right">
+                <img src="imagens/imagem-lateral-2.jpg" alt="Imagem lateral 2">
+            </div>
+        </div>
+
+        <section class="video-section">
+            <h2 class="section-title" style="text-align: center; margin-top: 40px;">Conheça a Nossa Escola</h2>
+            <div class="video-container">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/S-9VJJPsdLA?si=lYQhsQA--NC8JiPN" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="sobre.html">Sobre Nós</a>
+                <a href="#">Contato</a>
+                <a href="#">Política de Privacidade</a>
+            </div>
+            <p>© 2025 Escola Fictícia. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
